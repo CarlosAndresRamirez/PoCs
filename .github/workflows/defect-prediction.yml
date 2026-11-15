@@ -130,6 +130,7 @@ jobs:
       - name: Run defect prediction
         env:
           CIPHER_KEY: ${{ secrets.SDP_AUTH_TOKEN }}
+          BATCH_API_TOKEN: ${{ secrets.SDP_API_TOKEN }}
         run: |
           set -euo pipefail
           
